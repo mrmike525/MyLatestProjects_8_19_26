@@ -1,0 +1,64 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+.diceArea {
+    position: relative;
+    height: 95vh;
+}
+.dice {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background-color: black;
+    /* overflow: hidden; */
+    left: 50vw;
+    top: 20%;
+    transform: translateX(-50%);
+}
+.number {
+    color: antiquewhite;
+    font-size: 200px;
+    display: block;
+    /* padding: 20px;  */
+    position: relative;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background-color: orange;
+    text-align: center;
+}
+
+.button {
+    position: relative;
+    left: 50%;
+    top: 70%;
+    transform: translate(-50%);
+    font-size: 50px;
+}
+body {
+    background-color: red;
+}
+
+.diceOne {
+    width: auto;
+    height: 100px;
+    aspect-ratio: 1/1;
+    background-color: black;
+    color: white;
+    font-size: 100px;
+    position: relative;
+    
+}
+.diceOne > div {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+.diceTwo {
+    
+}
+
+

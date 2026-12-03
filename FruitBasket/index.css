@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.mainDiv {
+    height: 95vh;
+    padding: 20px;
+    border: 20px;
+    margin: 20px;
+    /* background-image: url("./Images/FruitBasket.jpg"); */
+    background-image: linear-gradient(to right, rgba(221, 73, 5, 0.665)), url("./Images/FruitBasket.jpg");
+    background-position-x: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.headLiner {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 160px;
+    text-align: center;
+    color: rgba(11, 66, 10, 0.652);
+    background-color: rgba(255, 255, 255, 0.587);
+    text-decoration: none;
+}
+.headLiner:hover {
+    font-size: 200px;
+    color: rgb(220, 54, 54);
+    transition: color .3s ease-in-out;
+}
+body {
+    background-color: rgb(24, 19, 12);
+}

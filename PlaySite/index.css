@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+nav {
+    position: relative;
+    /* margin: 200px; */
+    margin-top: 50px;
+    padding: 0;
+    /* z-index: 10; */
+    height: 10vh;
+    background-image: url("./Images/Me.jpeg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 50vw;
+    height: 40vh;
+    left: 25%;
+}
+.mainLink {
+    position: absolute;
+    left: 20vw;
+    font-size: 50px;
+}
+.hidden {
+    visibility: hidden;
+}
+.mainLink a{
+    text-decoration: none;
+}
+
+.mainDiv {
+    margin-top: 0;
+    /* position: relative; */
+    height: 95vh;
+    background-color: orange;
+    margin-top: 20vh;
+}
+
+body {
+    /* background-color: red; */
+}

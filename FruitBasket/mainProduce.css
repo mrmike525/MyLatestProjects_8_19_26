@@ -1,0 +1,32 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    letter-spacing: .1em;
+    list-style-position: inside;
+}
+.steps {
+    text-align: start;
+    position: relative;
+    left: 10%;
+    
+}
+.main {
+    background-image: linear-gradient(to right, rgba(171, 27, 25, 0.649)), 
+    url("./Images/lotAFruits.jpg");
+    background-size: cover;
+    height: 100vh;
+    text-align: center;
+    font-size: xx-large;
+    letter-spacing: .2em;
+    color: rgb(254, 33, 25);
+}
+nav > a{
+    text-decoration: none;
+    font-size: xx-large;
+}
+.mainContent {
+    background-color: rgba(8, 104, 182, 0.385);
+}
